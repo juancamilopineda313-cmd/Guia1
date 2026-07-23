@@ -8,5 +8,3 @@ const server = http.createServer((req, res) => {
 server.listen(3000, () => {
   console.log("Servidor ejecut�ndose en http://localhost:3000");
 });
-
-console.log(5+5);
